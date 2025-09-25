@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Portfolio Design System - Dark Purple Theme */
+
+@layer base {
+  :root {
+    /* Modern Tech Theme */
+    --background: 220 25% 6%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 25% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 25% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 193 75% 45%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 217 15% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 15% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 193 55% 35%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 15% 18%;
+    --input: 217 15% 18%;
+    --ring: 193 75% 45%;
+
+    --radius: 0.75rem;
+
+    /* Modern tech theme colors */
+    --tech-primary: 193 75% 45%;
+    --tech-secondary: 172 65% 50%;
+    --tech-accent: 195 85% 65%;
+    --sky-blue: 199 89% 48%;
+    --sky-blue-hover: 199 89% 38%;
+    --blue: 217 91% 60%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(193 75% 45%) 0%, hsl(172 65% 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 25% 6%) 0%, hsl(193 75% 15%) 100%);
+    --gradient-card: linear-gradient(135deg, hsl(222 25% 8%) 0%, hsl(217 15% 12%) 100%);
+    --shadow-glow: 0 0 30px hsl(193 75% 45% / 0.3);
+    --shadow-elegant: 0 20px 25px -5px hsl(193 75% 45% / 0.1), 0 10px 10px -5px hsl(193 75% 45% / 0.04);
+    --shadow-card: 0 10px 15px -3px hsl(193 75% 45% / 0.1), 0 4px 6px -2px hsl(193 75% 45% / 0.05);
+    
+    /* Enhanced animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-elegant: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Enhanced button styles */
+  .btn-gradient {
+    @apply bg-gradient-to-r from-primary to-tech-secondary hover:from-tech-secondary hover:to-primary;
+    @apply transition-all duration-300 hover:shadow-xl hover:scale-105;
+  }
+  
+  /* Card enhancements */
+  .card-enhanced {
+    @apply bg-card/50 backdrop-blur-sm border border-border/20;
+    @apply hover:bg-card/70 hover:border-primary/20 hover:shadow-xl;
+    @apply transition-all duration-300 hover:-translate-y-1;
+  }
+  
+  /* Glassmorphism effect */
+  .glass {
+    @apply bg-background/80 backdrop-blur-md border border-border/20;
+  }
+  
+  /* Text gradient */
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-tech-secondary to-tech-accent bg-clip-text text-transparent;
+  }
+  
+  /* Enhanced hover effects */
+  .hover-lift {
+    @apply transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl;
+  }
+}
